@@ -1,8 +1,9 @@
-#EXTM3U
-
-
-
-
-
-
-
+ #EXTM3U
+#EXTINF:-1,Turkmenistan
+https://iptv-org.github.io/iptv/countries/tm.m3u
+#EXTINF:-1,Turkey
+https://iptv-org.github.io/iptv/countries/tr.m3u
+#EXTINF:-1,Russia
+https://iptv-org.github.io/iptv/countries/ru.m3u
+#EXTINF:-1,Uzbekistan
+https://iptv-org.github.io/iptv/countries/uz.m3u
